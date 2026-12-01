@@ -1,1 +1,43 @@
+#include <iostream>
+#include <stdexcept>
+using namespace std;
 
+class InsufficientBalance : public runtime_error {
+public:
+    InsufficientBalance() : runtime_error("Insufficient balance") {}
+};
+
+class Account {
+    double balance = 1000;
+
+public:
+    void withdraw(double amount) {
+        if (amount <= 0)
+            throw invalid_argument("Invalid amount");
+
+        if (amount > balance)
+            throw InsufficientBalance();
+
+        balance -= amount;
+    }
+
+    double getBalance() const {
+        return balance;
+    }
+};
+
+int main() {
+    Account a;
+
+    try {
+        a.withdraw(400);
+        cout << "Withdrawal successful" << endl;
+    }
+    catch (const exception& e) {
+        cout << e.what() << endl;
+    }
+
+    cout << "Remaining Balance: " << a.getBalance() << endl;
+
+    return 0;
+}
