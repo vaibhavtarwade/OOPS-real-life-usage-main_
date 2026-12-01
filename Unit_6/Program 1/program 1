@@ -1,1 +1,22 @@
+#include <algorithm>
+#include <vector>
+#include <iostream>
+using namespace std;
 
+int main() {
+    vector<int> values{1,-2,3,-4,3};
+
+    for(auto it=values.begin(); it!=values.end();) {
+        if(*it < 0)
+            it = values.erase(it);
+        else
+            ++it;
+    }
+
+    values.erase(remove(values.begin(), values.end(), 3), values.end());
+
+    for(int n : values)
+        cout << n << '\n';
+
+    return 0;
+}
