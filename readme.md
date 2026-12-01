@@ -13,7 +13,7 @@ The programs demonstrate the use of Object-Oriented Programming concepts such as
 | **PRN**              | 125UIT1087                           |
 | **Class / Division** | SY B.Tech AI & DS – Div A            |
 | **Course Name**      | Object Oriented Programming with C++ |
-| **Unit**             | Unit I, II, III                              |
+| **Unit**             | Unit I, II, III,IV, V, VI            |
 
 ---
 
@@ -266,11 +266,23 @@ OOPS-real-life-usage/
 |   └── mini_project/
 |
 |__Unit_4/
-   │
-   ├── Program_01/
-   ├── Program_02/
-   ├── Program_03/
-
+|  │
+|  ├── Program_01/
+|  ├── Program_02/
+|  ├── Program_03/
+|
+|__Unit_5/
+|  |
+|  |__Program_01/
+|  |__Program_02/
+|  |__Program_03/
+|
+|__Unit_6/
+   |
+   |__Program_01/
+   |__Program_02/
+   |__Program_03/
+   |__Mini_Project/
 '''
 Each program contains its corresponding C++ source code.
 
