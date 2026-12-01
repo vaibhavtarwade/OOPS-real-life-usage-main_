@@ -1,1 +1,19 @@
+#include <deque>
+#include <iostream>
+using namespace std;
 
+int main() {
+    deque<int> tasks{2,3};
+
+    tasks.push_front(1);
+    tasks.push_back(4);
+
+    tasks.pop_front();
+
+    for(int task : tasks)
+        cout << task << ' ';
+
+    cout << '\n';
+
+    return 0;
+}
